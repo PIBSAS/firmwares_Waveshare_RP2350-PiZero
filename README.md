@@ -34,3 +34,4 @@
 /ZxSpectrumRP2350PiZero_720x576x50Hz.uf2
 ](https://github.com/fruit-bat/pico-zxspectrum/blob/main/uf2-rp2350-arm-s/ZxSpectrumRP2350PiZero_720x576x50Hz.uf2)
 - [Pico BK BK-001x emulator: z0p2](https://github.com/DnCraptor/PICO-BK/releases/download/v.1.6.5/z0p2-bk-VGA-HDMI-400MHz-PWM-1.6.5.uf2)
+- [z0p2-murmulator-os-HDMI-HID-2.5.3-252MHz-1.uf2](https://github.com/DnCraptor/murmulator-os2/releases/download/v.2.5.3/z0p2-murmulator-os-HDMI-HID-2.5.3-252MHz-1.uf2)
