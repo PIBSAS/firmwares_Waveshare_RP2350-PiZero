@@ -19,3 +19,12 @@
 
 # Codes examples:
 - [Codes examples](https://github.com/PIBSAS/codes_waveshare_rp2350_pizero)
+
+# Firmwares i've tried No need PSRAM:
+- [Pico PeanutGB](https://github.com/PicoPlus-devel/pico-peanutGB)
+- [Pico InfoNESPlus](https://github.com/PicoPlus-devel/pico-infonesPlus)
+- [Pico SMS Plus](https://github.com/PicoPlus-devel/pico-smsplus)
+- [Pico bootLoader](https://github.com/PicoPlus-devel/pico-bootLoader)
+- [Pico Phoenix](https://github.com/PicoPlus-devel/pico-phoenix)
+- [Pico Dragon's Lair](https://github.com/PicoPlus-devel/pico-dragonslair)
+- [Pico 1943](https://github.com/PicoPlus-devel/pico-1943)
