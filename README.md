@@ -28,3 +28,9 @@
 - [Pico Phoenix](https://github.com/PicoPlus-devel/pico-phoenix)
 - [Pico Dragon's Lair](https://github.com/PicoPlus-devel/pico-dragonslair)
 - [Pico 1943](https://github.com/PicoPlus-devel/pico-1943)
+- [pico-zxspectrum/uf2-rp2350-arm-s
+/ZxSpectrumRP2350PiZero_640x480x60Hz.uf2](https://github.com/fruit-bat/pico-zxspectrum/blob/main/uf2-rp2350-arm-s/ZxSpectrumRP2350PiZero_640x480x60Hz.uf2)
+- [pico-zxspectrum/uf2-rp2350-arm-s
+/ZxSpectrumRP2350PiZero_720x576x50Hz.uf2
+](https://github.com/fruit-bat/pico-zxspectrum/blob/main/uf2-rp2350-arm-s/ZxSpectrumRP2350PiZero_720x576x50Hz.uf2)
+- [Pico BK BK-001x emulator: z0p2](https://github.com/DnCraptor/PICO-BK/releases/download/v.1.6.5/z0p2-bk-VGA-HDMI-400MHz-PWM-1.6.5.uf2)
