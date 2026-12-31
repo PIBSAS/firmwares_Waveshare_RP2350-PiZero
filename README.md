@@ -38,3 +38,5 @@
 - [Pico 286 Waveshare: m1p2-286-F100-P166-378MHz-HDMI-I2S.uf2](https://github.com/petr-to/pico-286-waveshare/releases/download/v1.0.2/m1p2-286-F100-P166-378MHz-HDMI-I2S.zip)
 - [Pico PAC Plus: picoPacPlus_WaveShareRP2350PiZero_arm_piousb.uf2](https://github.com/PicoPlus-devel/pico-pacPlus/releases/latest/download/picoPacPlus_WaveShareRP2350PiZero_arm_piousb.uf2)
 - [Pico PCE Plus: picopcePlus_WaveShareRP2350PiZero_arm_piousb.uf2](https://github.com/PicoPlus-devel/pico-pcePlus/releases/latest/download/picopcePlus_WaveShareRP2350PiZero_arm_piousb.uf2)
+- [Pico Mooncresta: picoMoonCresta_WaveShareRP2350PiZero_arm_piousb.uf2](https://github.com/PicoPlus-devel/pico-mooncresta/releases/latest/download/picoMoonCresta_WaveShareRP2350PiZero_arm_piousb.uf2)
+- [Pico Galagino: picoGalagino_WaveShareRP2350PiZero_arm_piousb.uf2](https://github.com/PicoPlus-devel/pico-galagino/releases/latest/download/picoGalagino_WaveShareRP2350PiZero_arm_piousb.uf2)
