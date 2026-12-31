@@ -40,3 +40,4 @@
 - [Pico PCE Plus: picopcePlus_WaveShareRP2350PiZero_arm_piousb.uf2](https://github.com/PicoPlus-devel/pico-pcePlus/releases/latest/download/picopcePlus_WaveShareRP2350PiZero_arm_piousb.uf2)
 - [Pico Mooncresta: picoMoonCresta_WaveShareRP2350PiZero_arm_piousb.uf2](https://github.com/PicoPlus-devel/pico-mooncresta/releases/latest/download/picoMoonCresta_WaveShareRP2350PiZero_arm_piousb.uf2)
 - [Pico Galagino: picoGalagino_WaveShareRP2350PiZero_arm_piousb.uf2](https://github.com/PicoPlus-devel/pico-galagino/releases/latest/download/picoGalagino_WaveShareRP2350PiZero_arm_piousb.uf2)
+- [Pico 994A: pico994A_WaveShareRP2350PiZero_arm_piousb.uf2](https://github.com/PicoPlus-devel/pico-994A/releases/latest/download/pico994A_WaveShareRP2350PiZero_arm_piousb.uf2)
