@@ -36,3 +36,5 @@
 - [Pico BK BK-001x emulator: z0p2](https://github.com/DnCraptor/PICO-BK/releases/download/v.1.6.5/z0p2-bk-VGA-HDMI-400MHz-PWM-1.6.5.uf2)
 - [z0p2-murmulator-os-HDMI-HID-2.5.3-252MHz-1.uf2](https://github.com/DnCraptor/murmulator-os2/releases/download/v.2.5.3/z0p2-murmulator-os-HDMI-HID-2.5.3-252MHz-1.uf2)
 - [Pico 286 Waveshare: m1p2-286-F100-P166-378MHz-HDMI-I2S.uf2](https://github.com/petr-to/pico-286-waveshare/releases/download/v1.0.2/m1p2-286-F100-P166-378MHz-HDMI-I2S.zip)
+- [Pico PAC Plus: picoPacPlus_WaveShareRP2350PiZero_arm_piousb.uf2](https://github.com/PicoPlus-devel/pico-pacPlus/releases/latest/download/picoPacPlus_WaveShareRP2350PiZero_arm_piousb.uf2)
+- [Pico PCE Plus: picopcePlus_WaveShareRP2350PiZero_arm_piousb.uf2](https://github.com/PicoPlus-devel/pico-pcePlus/releases/latest/download/picopcePlus_WaveShareRP2350PiZero_arm_piousb.uf2)
